@@ -50,4 +50,3 @@ Use comments as often as you can, especially if the reason for a particular bloc
 - Prefer CSS (not Sass) multi-line comments anywhere that actual CSS will be compiled/output. Use Sass-style comments (`//`) in code that doesn't output any actual CSS (variables, mixins, functions, etc).
 - Use lots of white space in your comments. It makes code easier to scan and comments easier to read. Comment blocks should have at least one blank line above and below them.
 - Break comments that exceed 80 characters on to new lines
-

@@ -1,6 +1,6 @@
 We welcome feedback about Rivet from the IU developer community.
 
-If you're running into an issue with Rivet or have a suggestion for the team, please check out the process for [filing bug reports](Bug-reports.md) and [submitting feature requests](Feature-requests). 
+If you're running into an issue with Rivet or have a suggestion for the team, please check out the process for [filing bug reports](Bug-reports) and [submitting feature requests](Feature-requests). 
 
 Since we prefer for issues and requests to be transparent to the community and easily tracked, we generally avoid troubleshooting bugs or discussing feature requests in person.
 

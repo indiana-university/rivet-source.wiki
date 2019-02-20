@@ -1,4 +1,4 @@
-If you have general questions or comments about Rivet, we ask that you post them to either Slack or the mailing list. Please do not open issues for general questions or comments—issues are reserved for bug reports or feature requests only.
+If you have general questions or comments about Rivet, we ask that you post them to either Slack or the mailing list. Please do not open issues for general questions or comments — issues are reserved for bug reports or feature requests only.
 
 - [Rivet Slack channel](https://iuwebcommunity.slack.com/messages/rivet)
 - [Rivet mailing list](mailto:rivet-l@list.iu.edu)
