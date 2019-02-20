@@ -8,7 +8,7 @@ Before you file a bug report, take a look through the [open issues](https://gith
 
 If someone else has already filed a bug report, make relevant comments and add your :thumbsup: reaction. Use a reaction in place of a "+1" comment. The add reaction button — a plus next to a smiley face — is on the individual issue page itself, near the top right of the box containing the issue text.
 
-If you cannot find an existing issue that describes your bug or feature, submit an issue using the guidelines below.
+If you cannot find an existing issue that describes your bug, submit an issue using the guidelines below.
 
 Duplicate bug reports will be tagged with the `duplicate` label and closed with a reference to the duplicated issue.
 
@@ -24,7 +24,7 @@ You can also follow this [direct link to the new bug report form](https://github
 
 ## Writing a good bug report
 
-Answer the questions in the bug report template to the best of your ability—the more information we have, the better able we are to nail down and fix problems.
+Answer the questions in the bug report template to the best of your ability — the more information we have, the better able we are to nail down and fix problems.
 
 Bug reports that don't use this template will be closed.
 
