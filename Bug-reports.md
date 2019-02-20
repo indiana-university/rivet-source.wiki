@@ -1,6 +1,6 @@
 We track, discuss, and prioritize Rivet bugs using GitHub issues.
 
-To see the status of open bug reports, check out the [Rivet public backlog](https://github.com/orgs/indiana-university/projects/2). To see all open bug reports, head over to the [Rivet source repository](https://github.com/indiana-university/rivet-source/issues?q=is%3Aissue+is%3Aopen+label%3A%22bug+%3Abug%3A%22).
+To see the status of open bug reports, check out the [Rivet public backlog](https://github.com/orgs/indiana-university/projects/2). To see all open bug reports, head over to the [Rivet issues page](https://github.com/indiana-university/rivet-source/issues?q=is%3Aissue+is%3Aopen+label%3A%22bug+%3Abug%3A%22).
 
 ## Before filing a bug report
 

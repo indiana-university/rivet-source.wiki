@@ -1,3 +1,7 @@
+We track, discuss, and prioritize Rivet feature requests using GitHub issues.
+
+To see the status of open feature requests, check out the [Rivet public backlog](https://github.com/orgs/indiana-university/projects/2). To see all open feature requests sorted by most :thumbsup: reactions, head over to the [Rivet issues page](https://github.com/indiana-university/rivet-source/issues?q=is%3Aissue+is%3Aopen+label%3Arequest+sort%3Areactions-%2B1-desc).
+
 ## Before making a feature request
 
 Before you submit a feature request, take a look through the [open issues](https://github.com/indiana-university/rivet-source/issues?q=is%3Aissue+is%3Aopen+label%3Arequest) to see if someone else has already requested a similar feature.
