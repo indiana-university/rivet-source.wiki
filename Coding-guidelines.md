@@ -6,7 +6,7 @@ When writing code for use with Rivet, please follow the guidelines on this page.
 
 - All markup must be [valid HTML5](https://validator.w3.org/#validate_by_input)
 - Use [semantic HTML elements](https://developer.mozilla.org/en-US/docs/Glossary/Semantics#Semantics_in_HTML) to represent content when possible
-- Use appropriate [Accessible Rich Internet Applications (ARIA) attributes](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) when you're unable to appropriately describe your content using semantic HTML elements 
+- Use [Accessible Rich Internet Applications (ARIA) attributes](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) when you're unable to appropriately describe your content using semantic HTML elements 
 - Use 2 spaces for indentation
 - Use lowercase tags (`<h1>` not `<H1>`)
 
@@ -26,7 +26,7 @@ Many of these guidelines are borrowed from [Airbnb's coding style guide](https:/
 - Put a semicolon `;` after each CSS rule in a declaration, including the last rule
 - Put the closing brace `}` of rule declarations on its own line
 - Put blank lines between rule declarations
-- Use Rivet Sass variables for [color](#) and [spacing](#) where possible
+- Use Rivet Sass variables for color and spacing where possible
 
 ```css
 .css-rule {
@@ -52,3 +52,13 @@ Use comments as often as you can, especially if the reason for a particular bloc
 - Prefer CSS (not Sass) multi-line comments anywhere that actual CSS will be compiled/output. Use Sass-style comments (`//`) in code that doesn't output any actual CSS (variables, mixins, functions, etc).
 - Use lots of white space in your comments. It makes code easier to scan and comments easier to read. Comment blocks should have at least one blank line above and below them.
 - Break comments that exceed 80 characters on to new lines.
+
+```css
+/**
+ * This is a really nice comment that helps other people.
+ */
+
+.css-rule {
+  display: block;
+}
+```
