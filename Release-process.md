@@ -18,6 +18,6 @@ Patch releases will be communicated using the same channels as the monthly relea
 
 We use [semantic versioning](https://semver.org/) to describe Rivet releases, such as `1.3.0`.
 
-- We'll increment the **major version** when we release a new version of Rivet that's incompatible with previous versions. Major releases happen _very_ rarely and will be led up to with a lot of communication.
-- We'll increment the **minor version** when we add new functionality that's compatible with the current major version of Rivet. Many monthly releases will bump up the minor version.
-- We'll increment the **patch version** when we fix bugs in a backwards-compatible way. Most monthly releases and all patch releases will bump up the patch version.
+- We'll increment the **major version** (first number) when we release a new version of Rivet that's incompatible with previous versions. Major releases happen _very_ rarely and will be led up to with a lot of communication.
+- We'll increment the **minor version** (second number) when we add new functionality that's compatible with the current major version of Rivet. Many monthly releases will bump up the minor version.
+- We'll increment the **patch version** (third number) when we fix bugs in a backwards-compatible way. Most monthly releases and all patch releases will bump up the patch version.
