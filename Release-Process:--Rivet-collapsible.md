@@ -20,7 +20,7 @@ git flow release publish x.x.x
 
 Upon publish (and every subsequent push), CircleCI will build, test, and publish the package to npm with an `rc` tag. During this process, CircleCI will update the version in your `package.json` file. **You will need to pull your release after every publish and push.**
 
-##Finishing a release
+## Finishing a release
 
 When you are ready, submit a pull request with a review request for [Levi](https://github.com/levimcg), [Rachel](https://github.com/illusivesunrae), or [Scott](https://github.com/scottanthonymurray). If changes are requested, make them. Once the PR is approved, update the `package.json` version to the appropriate release number. **You must include `[skip ci]` at the end of your commit message.** Finally, `finish` your release.
 
