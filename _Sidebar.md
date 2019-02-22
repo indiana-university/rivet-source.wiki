@@ -23,3 +23,4 @@
 
 * [Production release](https://github.com/indiana-university/rivet-source/wiki/Production-release)
 * [Creating a prerelease](https://github.com/indiana-university/rivet-source/wiki/Creating-a-pre-release)
+* [Release process (Rivet collapsible)](https://github.com/indiana-university/rivet-source/wiki/Release-Process:--Rivet-collapsible)
