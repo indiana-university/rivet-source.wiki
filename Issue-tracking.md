@@ -30,7 +30,7 @@ In addition to closing fixed bugs and implemented feature requests, we'll close 
 |Reason|Label|
 |------|-----|
 |`duplicate`|A duplicate of another bug or feature request|
-|`not enough information`|We were unable to get more information from the submitter|
+|`not enough info`|We were unable to get more information from the submitter|
 |`add-on candidate`|A feature request we don't think is appropriate for Rivet core, but might make a good add-on for a specific use case|
 |`as designed`|The reported bug is in fact Rivet working as intended|
 |`question`|A question, which should be [directed to Slack or the mailing list](Questions-comments)|
