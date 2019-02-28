@@ -13,11 +13,13 @@ We give all issues one or more of the following labels:
 |Type|Description|
 |----|-----------|
 |`bug`|A verified bug in Rivet's implementation|
+|`needs more info`|A reported bug we need more information about to verify|
 |`request`|An accepted feature request awaiting implementation|
 |`discussion`|A feature request we'd like more information about before we accept or reject it|
 |`maintenance`|A needed update or maintenance task for our internal development tools|
 |`design`|An issue needing the attention of a visual designer|
 |`good first issue`|A good issue for those looking to make their first contribution to Rivet|
+|`havent forgotten`|An issue we haven't forgotten about, but have been unable to prioritize; pull requests encouraged|
 
 We'll also label issues with a future Rivet version number (like `1.3.0`) when they're scheduled to be fixed (in the case of bugs) or added (in the case of feature requests) as part of a release.
 
