@@ -31,7 +31,7 @@ We'll do our best to prioritize issues important to the community. However, we'l
 
 ### First Tuesday of each month
 
-The following Tuesday (the first week of the new month), we'll meet to plan development for the that month’s release.
+The following Tuesday (the first week of the new month), we'll meet to plan development for that month’s release.
 
 Any incomplete issues from the previous month’s `In progress` column will automatically go to the top of the `In progress` list for the next month. These issues have priority over new issues labeled `request` in the `To-do` column, and new feature requests will not be worked on until all issues from the previous month have been completed.
 
