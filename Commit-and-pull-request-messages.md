@@ -1,4 +1,4 @@
-# Commit and pull request message guidelines
+# Commit and pull request messages
 
 When writing commit and pull request messages, please stick to the guidelines on this page where possible.
 
