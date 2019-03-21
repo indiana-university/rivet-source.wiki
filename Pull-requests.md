@@ -11,11 +11,11 @@ These instructions assume you're familiar with using Git and GitHub. You can [le
 1. Fork the `rivet-source` repository, then clone your fork locally. Follow these [instructions on syncing your local fork with the Rivet repository](https://help.github.com/articles/fork-a-repo/#keep-your-fork-synced). 
 1. Set your new `upstream` remote to `https://github.com/indiana-university/rivet-source.git`.
 1. Create a new feature branch off `develop` (the default branch) with the prefix `feature/` (such as `feature/your-feature-name`).
-1. Write your code! Be sure to check out our [coding style guide](Coding-guidelines) and our [criteria for evaulating new features](Feature-requests#how-we-evaluate-feature-requests).
+1. Write your code! Be sure to check out our [coding style guide](Coding-guidelines), [commit message guidelines](Commit-and-pull-request-messages), and [criteria for evaulating new features](Feature-requests#how-we-evaluate-feature-requests).
 1. Commit your changes. Be sure to keep your commits narrow in scope and avoid committing changes not related to your fix or feature.
 1. Locally merge any `upstream` changes into your feature branch using the command `git pull upstream develop`.
 1. Push your feature branch to your fork using the command `git push origin feature/your-feature-name`.
-1. [Open a pull request](https://github.com/indiana-university/rivet-source/compare) with a title and clear description of your feature branch against `develop`.
+1. [Open a pull request](https://github.com/indiana-university/rivet-source/compare) with a title and clear description of your feature branch against `develop`. Be sure to review our [pull request message guidelines](Commit-and-pull-request-messages).
 1. If you're not affiliated with Indiana University, a member of the Rivet team will reach out to have you sign a [Contributor License Agreement](Contributor-license-agreement) if you haven't already done so.
 
 ## After opening your pull request
