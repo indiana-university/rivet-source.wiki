@@ -35,4 +35,5 @@
     <!-- end-overview -->
     ```
 1. Manually attach a ZIP file of "dist" files (what's in the npm package: `css/`, `js/`, `sass/`, `index.html`) to the GitHub.com Release. This is the file we point to for the Rivet "download" on the documentation site. This file is created as part of the `npm run build` script.
+1. **NOTE**: It is important that you attach the .zip file **before** publishing the release. Click the "Publish Release" button to finish creating the GitHub release.
 1. The new version of JavaScript and CSS will automatically be uploaded to assets.uits.iu.edu via GitHub webhook + PHP script (to parse the version) + Shell script on Webserve (to create the folders and download the zip and move the files).
