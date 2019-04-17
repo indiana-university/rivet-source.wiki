@@ -33,3 +33,15 @@ git push origin --tags
 ```
 
 This process will merge the `release` into `master`, associate it with a release tag, back-merge `release` into `develop`, remove `release`, and push the changes and tags to the repository. This will trigger CircleCI to start the build-test-publish process for `master`, publishing a new package version to npm.
+
+## Publishing to GitHub Pages
+
+Once `master` has finished going through the CircleCI process, you will need to update the `gh-pages` branch.
+
+```
+git checkout master
+git pull
+npm run deploy
+```
+
+This will build the `docs` folder, copy the CircleCI configurations into the `docs` folder, and deploy it to the `gh-pages` branch.
