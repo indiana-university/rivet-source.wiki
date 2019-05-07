@@ -1,0 +1,41 @@
+# Editorial style guide
+
+When writing documentation for components and add-ons, please stick to the guidelines on this page where possible.
+
+## Stylization
+
+- Use "HTML"
+- Use "CSS"
+- Use "Sass" not "SASS"
+- Use "JavaScript", not "Javascript" or "JS"
+- Use "px" and "rem", not "PX" or "REM"
+    - Do not include a space between a unit of measure and its value
+        - **Bad example**: 25 px
+        - **Good example**: 25px
+
+## Addressing the reader
+
+- Use "you", not "a developer" or "developers"
+    - **Bad example**: "Width utilities allow a developer to constrain the width of a form field."
+    - **Good example**: "Width utilities allow you to constrain the width of a form field."
+
+## Nomenclature
+
+- "Rivet" is unnecessary
+    - **Bad example**: "Use the Rivet width utilities to constrain an element's width."
+    - **Good example**: "Use the width utilities to constrain an element's width."
+- "component" should be lowercase
+- Include the word "component" the first time a component's name is mentioned in a paragraph; it can be left off in subsequent mentions
+    - **Example**: "Use a box component to visually group related content. You can apply custom styles to a box."
+- Use the indefinite article "a" to refer to a component
+    - **Bad example**: "Use the box component to group content."
+    - **Good example**: "Use a box component to group content."
+- "add-on" should be lowercase with a dash
+- Use the indefinite article "a" to refer to an add-on
+- Use the definite article "the" to refer to a collection of utility classes
+    - **Example**: "the flex utilities"
+- "variant", not "variation"
+- "application", not "app"
+- "documentation", not "doc" or "docs"
+- "navigation", not "nav"
+- Avoid shortening words generally
