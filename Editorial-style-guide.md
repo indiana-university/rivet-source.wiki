@@ -48,7 +48,7 @@ Rivet documentation adheres to the [UITS editorial style guide](https://kb.iu.ed
 - Use sentence case for titles and summaries
     - 🤕: "Using the Calendar Datepicker"
     - 😄: "Using the calendar datepicker"
-- Component summary text should start with a verb
+- Component summary text should be imperative statements that start with a verb
     - 🤕: "These utilities make it easy to show or hide content depending on screen size"
     - 😄: "Show or hide content depending on screen size"
 - Do not include periods at the end of titles or summaries
