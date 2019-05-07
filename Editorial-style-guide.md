@@ -8,7 +8,7 @@ Rivet documentation adheres to the [UITS editorial style guide](https://kb.iu.ed
 
 - Use "HTML"
 - Use "CSS"
-- Use "Sass" not "SASS"
+- Use "Sass", not "SASS"
 - Use "JavaScript", not "Javascript" or "JS"
 - Use "px" and "rem", not "PX" or "REM"
     - Do not include a space between a unit of measure and its value
