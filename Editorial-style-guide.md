@@ -72,7 +72,7 @@ Wrap the following items in `code` tags:
     - Do not include the trailing `:` in CSS property names
 - Sass variable names
     - Include the leading `$` for Sass variable names, such as `$width-xl`
-- JavaScript variables, class names, functions, and methods
+- JavaScript variables, class names, functions, methods, and custom events
     - Include `()` after JavaScript function and method names, such as `init()`
     - Do not include the leading `.` for JavaScript method names
 - Filenames or file paths
