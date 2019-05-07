@@ -39,3 +39,13 @@ When writing documentation for components and add-ons, please stick to the guide
 - "documentation", not "doc" or "docs"
 - "navigation", not "nav"
 - Avoid shortening words generally
+
+## Titles and summaries
+
+- Use sentence case for titles and summaries
+    - **Bad example*: "Using the Calendar Datepicker"
+    - **Good example*: "Using the calendar datepicker"
+- Component summary text should start with a verb
+    - **Bad example*: "These utilities make it easy to show or hide content depending on screen size"
+    - **Good example*: "Show or hide content depending on screen size"
+- Do not include periods at the end of titles or summaries
