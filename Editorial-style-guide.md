@@ -2,6 +2,8 @@
 
 When writing documentation for components and add-ons, please stick to the guidelines on this page where possible.
 
+Rivet documentation adheres to the [UITS Editorial Style Guide](https://kb.iu.edu/d/styl).
+
 ## Stylization
 
 - Use "HTML"
@@ -21,7 +23,7 @@ When writing documentation for components and add-ons, please stick to the guide
 
 ## Nomenclature
 
-- "Rivet" is unnecessary
+- "Rivet" is unnecessary when describing a component, add-on, or set of utilities
     - 🤕: "Use the Rivet width utilities to constrain an element's width."
     - 😄: "Use the width utilities to constrain an element's width."
 - "component" should be lowercase
