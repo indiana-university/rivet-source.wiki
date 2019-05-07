@@ -39,13 +39,39 @@ When writing documentation for components and add-ons, please stick to the guide
 - "documentation", not "doc" or "docs"
 - "navigation", not "nav"
 - Avoid shortening words generally
+- CSS classes are "added", not "attached" or "applied"
 
 ## Titles and summaries
 
 - Use sentence case for titles and summaries
-    - **Bad example*: "Using the Calendar Datepicker"
-    - **Good example*: "Using the calendar datepicker"
+    - **Bad example**: "Using the Calendar Datepicker"
+    - **Good example**: "Using the calendar datepicker"
 - Component summary text should start with a verb
-    - **Bad example*: "These utilities make it easy to show or hide content depending on screen size"
-    - **Good example*: "Show or hide content depending on screen size"
+    - **Bad example**: "These utilities make it easy to show or hide content depending on screen size"
+    - **Good example**: "Show or hide content depending on screen size"
 - Do not include periods at the end of titles or summaries
+- Do not include the word "variant" in subheadings:
+    - **Bad example**: "Compact box variant"
+    - **Good example**: "Compact box"
+
+## Code
+
+Wrap the following items in `code` tags:
+
+- Rivet version numbers, such as `1.5.0`
+- HTML elements
+    - Do not include `<>` around an element name by itself
+        - **Bad example**: `<div>`
+        - **Good example**: `div`
+        - **Exception**: An HTML element with attributes, such as `<div class="rvt-p-all-xxl">`
+- CSS class names or parts of class names
+    - Include the leading `.` for full CSS class names, such as `.rvt-sr-only`
+- CSS properties
+    - Do not include the trailing `:` in CSS property names
+- Sass variable names
+    - Include the leading `$` for Sass variable names, such as `$width-xl`
+- JavaScript variables, class names, functions, and methods
+    - Include `()` after JavaScript function and method names, such as `init()`
+    - Do not include the leading `.` for JavaScript method names
+- Filenames or file paths
+- Do not put units of measurement in `code` tags
