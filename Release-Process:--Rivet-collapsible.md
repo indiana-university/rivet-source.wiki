@@ -22,14 +22,13 @@ Upon publish (and every subsequent push), CircleCI will build, test, and publish
 
 ## Finishing a release
 
-When you are ready, submit a pull request with a review request for [Levi](https://github.com/levimcg), [Rachel](https://github.com/illusivesunrae), or [Scott](https://github.com/scottanthonymurray). If changes are requested, make them. Once the PR is approved, update the `package.json` version to the appropriate release number. **You must include `[skip ci]` at the end of your commit message.** Finally, `finish` your release.
+When you are ready, submit a pull request with a review request for [Levi](https://github.com/levimcg), [Rachel](https://github.com/illusivesunrae), or [Zach](https://github.com/zttodd). If changes are requested, make them. Once the PR is approved, update the `package.json` version to the appropriate release number. **You must include `[skip ci]` at the end of your commit message.** Finally, `finish` your release.
 
 ```
 git add .
 git commit -m "Updated package.json to version x.x.x [skip ci]"
 git push
 git flow release finish -p x.x.x
-git push origin --tags
 ```
 
 This process will merge the `release` into `master`, associate it with a release tag, back-merge `release` into `develop`, remove `release`, and push the changes and tags to the repository. This will trigger CircleCI to start the build-test-publish process for `master`, publishing a new package version to npm.
