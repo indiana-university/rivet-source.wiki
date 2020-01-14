@@ -24,7 +24,6 @@
 **Internal**
 
 * [Production release](https://github.com/indiana-university/rivet-source/wiki/Production-release)
-* [Creating a prerelease](https://github.com/indiana-university/rivet-source/wiki/Creating-a-pre-release)
 
 **Rivet v2**
 * [Brief overview](https://github.com/indiana-university/rivet-source/wiki/Rivet-v2)
