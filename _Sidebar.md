@@ -24,6 +24,4 @@
 **Internal**
 
 * [Production release](https://github.com/indiana-university/rivet-source/wiki/Production-release)
-
-**Rivet v2**
-* [Brief overview](https://github.com/indiana-university/rivet-source/wiki/Rivet-v2)
+* [Alpha release](https://github.com/indiana-university/rivet-source/wiki/Alpha-release
