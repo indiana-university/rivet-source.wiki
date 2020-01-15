@@ -31,7 +31,13 @@ Upon publishing your release (and upon each `push` thereafter), CircleCI will bu
 1. Once the PR is approved, update the `package.json` version to the appropriate release number. **You must include [skip ci] at the end of your commit message.**
 1. Finally, `finish` your release.
 
-This process will merge the `release` into `master`, associate it with a `release` tag, back-merge `release` into `develop`, remove `release`, and push the changes and tags to the repository. This will trigger CircleCI to start the build-test-publish process for `master`, publishing a new package version to npm.
+This process will:
+- Merge the `release` into `master`
+- Associate it with a `release` tag
+- Back-merge `release` into `develop`
+- Remove `release`
+-Push the changes and tags to the repository. 
+- Trigger CircleCI to start the build-test-publish process for `master`, publishing a new package version to npm.
 
 ### Create a GitHub release
 
