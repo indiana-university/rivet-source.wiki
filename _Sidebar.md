@@ -24,4 +24,4 @@
 **Internal**
 
 * [Production release](https://github.com/indiana-university/rivet-source/wiki/Production-release)
-* [Alpha release](https://github.com/indiana-university/rivet-source/wiki/Alpha-release
+* [Alpha release](https://github.com/indiana-university/rivet-source/wiki/Alpha-release)
