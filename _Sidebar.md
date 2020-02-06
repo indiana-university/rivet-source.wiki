@@ -21,7 +21,11 @@
 * [Feedback channels](https://github.com/indiana-university/rivet-source/wiki/Feedback-channels)
 * [Contributor license agreement](https://github.com/indiana-university/rivet-source/wiki/Contributor-license-agreement)
 
-**Internal**
+**Internal Processes**
 
 * [Production release](https://github.com/indiana-university/rivet-source/wiki/Production-release)
 * [Alpha release](https://github.com/indiana-university/rivet-source/wiki/Alpha-release)
+
+**Internal Concepts**
+
+* [Design tokens](https://github.com/indiana-university/rivet-source/wiki/Rivet-design-tokens)
