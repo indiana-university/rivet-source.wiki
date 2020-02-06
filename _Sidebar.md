@@ -28,4 +28,4 @@
 
 **Internal Concepts**
 
-* [Design tokens](https://github.com/indiana-university/rivet-source/wiki/Rivet-design-tokens)
+* [Design tokens](https://github.com/indiana-university/rivet-source/wiki/Design-tokens)
