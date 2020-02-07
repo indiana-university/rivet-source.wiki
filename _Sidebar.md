@@ -27,6 +27,7 @@
 * [Alpha release](https://github.com/indiana-university/rivet-source/wiki/Alpha-release)
 * Design Tokens
     * [Built-in formats](https://github.com/indiana-university/rivet-source/wiki/Using-Style-Dictionary's-built-in-formats)
+    * [Create new tokens](https://github.com/indiana-university/rivet-source/wiki/Create-a-new-design-token)
 
 **Internal Concepts**
 
