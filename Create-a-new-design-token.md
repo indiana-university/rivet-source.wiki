@@ -1,4 +1,4 @@
-Rivet uses Style Dictionary to manage and build design tokens. If you are unfamiliar with Style Dictionary or the concept of design tokens, please review our documentation ([Style Dictionary for Rivet](https://github.com/indiana-university/rivet-source/wiki/Style-Dictionary), [Rivet design tokens](https://github.com/indiana-university/rivet-source/wiki/Design-tokens)) before continuing.
+Rivet uses [Style Dictionary](https://github.com/indiana-university/rivet-source/wiki/Style-Dictionary) to manage and build design tokens. If you are unfamiliar with Style Dictionary or the concept of design tokens, please review our documentation ([Style Dictionary for Rivet](https://github.com/indiana-university/rivet-source/wiki/Style-Dictionary), [Rivet design tokens](https://github.com/indiana-university/rivet-source/wiki/Design-tokens)) before continuing.
 
 ## Create token source file
 
