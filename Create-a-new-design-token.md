@@ -2,9 +2,7 @@ Rivet uses [Style Dictionary](https://amzn.github.io/style-dictionary/#/) to man
 
 ## Create token source file
 
-1. Create a new `.json` file for your token within the `tokens` folder.
-
-If you are not sure how to structure the `JSON` for your token, please review our token structure guidelines.
+Create a new `.json` file for your token within the `tokens` folder.
 
 
 
