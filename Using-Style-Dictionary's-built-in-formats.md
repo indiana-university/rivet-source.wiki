@@ -1,0 +1,57 @@
+Style Dictionary uses _formats_ to define the output of your created files. It comes with many pre-defined formats (such as outputting to CSS variables, Sass variables, Sass maps, or ES6 modules, and others), which are selected using the `format` property in the configuration file.
+
+The following examples include configuration set in `.tokens.config.js`. This example is outputting the tokens as Sass variables:
+
+```
+{
+  "source": ["src/tokens/**/*.json"],
+  "platforms": {
+    "sass": {
+      "buildPath": "tokens/scss",
+      "transformGroup": "scss",
+      "files": [
+        {
+          "format": "scss/variables",
+          "destination": "variables.scss",
+          "options": {
+            "showFileHeader": false
+          }
+        }
+      ]
+    }
+  }
+}
+```
+
+Some built-in formats, such as `scss/map-flat` and `scss/map-deep` have additional options that can be configured. In this example, `mapName` will set the name of the map created in `map.scss` to `$my-tokens`.
+
+```
+{
+  "source": ["src/tokens/**/*.json"],
+  "platforms": {
+    "sass": {
+      "buildPath": "tokens/scss/map",
+      "transformGroup": "scss",
+      "files": [
+        {
+          "format": "scss/map-flat",
+          "destination": "map.scss",
+          "mapName": "my-tokens"
+          "options": {
+            "showFileHeader": false
+          }
+        }
+      ]
+    }
+  }
+}
+```
+
+Which will output to the following within `map.scss`:
+
+```
+$my-tokens: (
+  'key1': 'value1',
+  'key2': 'value2',
+  'key3': 'value'3'
+);
