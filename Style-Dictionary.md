@@ -4,6 +4,18 @@ Starting in v2.0.0 Rivet will begin using Style Dictionary to manage and manipul
 
 Style Dictionary is a tool creating and managing cross-platform styles. This will allow the Rivet team to create style-related variables in one consistent format, which can then be translated into other relevant formats for the Rivet community to consume in their own projects.
 
-## How does it work?
+## How is it configured?
 
-Style Dictionary uses a configuration file (`tokens-config.json`) in the root directory of the project to control the manipulation of our design tokens. Within the config file we establish where it can find our design tokens, how we would like to transform them (ex. scss, less, etc.), how to format/limit the data, and where the output should go.
+```
+|-- .tokens.config.json
+|-- gulpfile.js
+```
+There are two main files used to configure the Rivet implementation of Style Dictionary — `.tokens.config.json` and `gulpfile.js`.
+
+### .tokens.config.json
+
+`.tokens.config.json` is housed in the root directory of the project and serves as the main entry point for the token manipulation process. Within the config file we establish where our design tokens are located, how we would like to transform them (ex. scss, less, etc.), how to format/filter the data, and where the output should go.
+
+### gulpfile.js
+
+Because Rivet uses `Gulp` as its primary build tool, processes related to building the design tokens occur within the `gulpfile.js`. New formats and filters are registered to Style Dictionary through the `gulpfile.js`.
