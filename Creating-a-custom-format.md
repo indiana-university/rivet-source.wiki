@@ -1,4 +1,4 @@
-If you would like to adjust a format's output, this can be accomplished by creating a new format using the method `registerFormat`. The following example takes the dictionary (created by Style Dictionary from the source tokens) and creates a Sass map structure output called `rvt/scss/map-simple`:
+Style Dictionary provides a number of [built-in formats](https://github.com/indiana-university/rivet-source/wiki/Using-Style-Dictionary's-built-in-formats) for manipulating tokens; however, a token can be manipulated using custom formats. To accomplish this, Style Dictionary provides the `registerFormat` method. The following example takes the dictionary (created by [Style Dictionary](https://amzn.github.io/style-dictionary/#/) from the source tokens) and produces a [Sass map](https://github.com/indiana-university/rivet-source/wiki/Create-a-sass-map-from-a-design-token) called `rvt/scss/map-simple`:
 
 **gulpfile.js**:
 ```
