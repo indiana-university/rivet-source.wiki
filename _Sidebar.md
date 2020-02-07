@@ -29,3 +29,4 @@
 **Internal Concepts**
 
 * [Design tokens](https://github.com/indiana-university/rivet-source/wiki/Design-tokens)
+* [Style Dictionary](https://github.com/indiana-university/rivet-source/wiki/Style-Dictionary)
