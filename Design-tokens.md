@@ -28,7 +28,7 @@ Before Style Dictionary processes the design tokens, they are stored as `.json` 
 
 ### How are alternate formats produced?
 
-Style Dictionary accepts design tokens in the form of `.json` files, which can then be manipulated using a combination of filters and formats to produce translations for various platforms.
+Style Dictionary accepts design tokens in the form of `.json` files, which can then be manipulated using a combination of filters and formats to produce translations for various platforms. For specifics, see the specifics of the [Rivet Style Dictionary implementation](https://github.com/indiana-university/rivet-source/wiki/Style-Dictionary/).
 
 ### Where are the tokens stored after processing?
 
