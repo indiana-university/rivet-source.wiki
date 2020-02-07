@@ -25,11 +25,11 @@
 
 * [Production release](https://github.com/indiana-university/rivet-source/wiki/Production-release)
 * [Alpha release](https://github.com/indiana-university/rivet-source/wiki/Alpha-release)
-* Design tokens
+* [Design tokens]([Design tokens](https://github.com/indiana-university/rivet-source/wiki/Design-tokens)
     * [Built-in formats](https://github.com/indiana-university/rivet-source/wiki/Using-Style-Dictionary's-built-in-formats)
     * [Create new tokens](https://github.com/indiana-university/rivet-source/wiki/Create-a-new-design-token)
+    * [Create a sass map](https://github.com/indiana-university/rivet-source/wiki/Create-a-sass-map-from-a-design-token)
 
 **Internal Concepts**
 
-* [Design tokens](https://github.com/indiana-university/rivet-source/wiki/Design-tokens)
 * [Style Dictionary](https://github.com/indiana-university/rivet-source/wiki/Style-Dictionary)
