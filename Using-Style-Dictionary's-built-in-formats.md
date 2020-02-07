@@ -1,4 +1,4 @@
-Style Dictionary uses _formats_ to define the output of your created files. It comes with many pre-defined formats (such as outputting to CSS variables, Sass variables, Sass maps, or ES6 modules, and others). These can be assigned using the `format` property in the configuration file.
+[Style Dictionary](https://amzn.github.io/style-dictionary/#/) uses _formats_ to define the output of your created files. It comes with many pre-defined formats (such as outputting to CSS variables, Sass variables, Sass maps, or ES6 modules, and others). These can be assigned using the `format` property in the configuration file.
 
 This example is outputting the tokens as Sass variables:
 
