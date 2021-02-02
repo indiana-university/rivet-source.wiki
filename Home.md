@@ -6,7 +6,7 @@ The information on this wiki is intended for people who want to contribute to Ri
 
 * [Filing bug reports](Bug-reports)
 * [Requesting new features](Feature-requests)
-* [Creating add-ons](Add-ons)
+* [Asking general questions](Questions-comments)
 * [Opening pull requests](Pull-requests)
 
 If you have questions about this wiki, you can reach out to the Rivet team on [our Slack channel](https://iuwebcommunity.slack.com/messages/rivet) or send a message to the [Rivet mailing list](mailto:rivet@list.iu.edu).
