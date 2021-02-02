@@ -19,7 +19,7 @@ Our development cycle is built around [monthly releases](Release-process).
 
 On the last Tuesday of each month, the Rivet team will meet to review new [bug reports](Bug-reports) and [feature requests](Feature-requests) opened during the previous month. 
 
-After new bug reports and feature requests have been labeled, we'll [reach out to the Rivet community](Communicating-changes) with a link to [all feature requests needing votes ranked by most :thumbsup: reactions](https://github.com/indiana-university/rivet-source/issues?q=is%3Aissue+is%3Aopen+label%3Arequest+sort%3Areactions-%2B1-desc) in Github. In these monthly communications, we’ll ask folks to review the ranked feature list and upvote which requests they want prioritized.
+After new bug reports and feature requests have been labeled, we'll [reach out to the Rivet community](Communicating-changes) with a link to [all feature requests needing votes ranked by most :thumbsup: reactions](https://github.com/indiana-university/rivet-source/discussions/categories/feature-requests) in Github. In these monthly communications, we’ll ask folks to review the ranked feature list and upvote which requests they want prioritized.
 
 Open issues with the `bug` label will be given highest priority and always go to the top of the `To-do` and `In progress` columns.
 
@@ -27,7 +27,7 @@ Open issues with the `bug` label will be given highest priority and always go to
 
 Community votes on feature requests are due on the last Friday of each month.
 
-We'll do our best to prioritize issues important to the community. However, we'll also prioritize at our discretion issues that contribute to the strategic goals of our team, the User Experience Office, or UITS.
+We'll do our best to prioritize issues important to the community. However, we'll also prioritize at our discretion issues that contribute to the strategic goals of our team, Digital Campus, IU Studios, or UITS.
 
 ### First Tuesday of each month
 
@@ -37,7 +37,7 @@ Any incomplete issues from the previous month’s `In progress` column will auto
 
 Once open bug reports are prioritized and assigned, the team will pull any new issues labeled `request` from the community-ranked list into the `To-do` column of the [public backlog project board](https://github.com/orgs/indiana-university/projects/2). The `To-do` column will be ordered from top to bottom by most upvotes. 
 
-If there are feature requests in the `To-do` column that we feel confident we can complete or make meaningful progress on in the next month, we'll move them into the `In progress` column and assign them to a Rivet team member.
+If there are feature requests in the `To-do` column that we feel confident we can complete or make meaningful progress on in the next month, we'll move them into the `In progress` column.
 
 ### First week of each month
 
@@ -54,5 +54,5 @@ The table below describes the priority we give to each different kind of issue w
 |Bugs|Very high|
 |Incomplete issues from previous month|High|
 |Feature requests|Medium|
-|Discussions|Low|
+|General questions|Low|
 |Anything else|Very low|
