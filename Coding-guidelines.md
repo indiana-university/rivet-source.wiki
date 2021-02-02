@@ -43,7 +43,16 @@ Many of these guidelines are borrowed from [Airbnb's coding style guide](https:/
 
 ## JavaScript
 
-Use [JavaScript Standard Style](https://standardjs.com/).
+- Use [JavaScript Standard Style](https://standardjs.com/).
+- Use `data` attributes instead of CSS classes to target DOM elements with JavaScript; CSS classes should not be used to represent component state or determine behavior
+
+```html
+<!-- Incorrect -->
+<div class="rvt-my-component-name"></div>
+
+<!-- Correct -->
+<div data-my-component-name></div>
+```
 
 ## Comments
 
