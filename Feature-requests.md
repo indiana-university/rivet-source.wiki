@@ -6,7 +6,7 @@ To see the status of open feature requests, check out the [Rivet public backlog]
 
 ## Before making a feature request
 
-Before you submit a feature request, take a look through the [list of feature request discussions](https://github.com/indiana-university/rivet-source/discussions/categories/feature-requests) to see if someone else has already requested a similar feature.
+Before you submit a feature request, take a look through the [list of open feature request discussions](https://github.com/indiana-university/rivet-source/discussions/categories/feature-requests) to see if someone else has already requested a similar feature.
 
 If someone else has already requested a new feature similar to yours, make relevant comments and add your :thumbsup: reaction. Use a reaction in place of a "+1" comment. The add reaction button — a smiley face — is on the individual discussion page itself, near the bottom left of the box containing the first post in the thread.
 
