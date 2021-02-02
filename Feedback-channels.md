@@ -8,6 +8,10 @@ Since we prefer for issues and requests to be transparent to the community and e
 
 For general questions, comments, or discussion, you can get in touch with us in a few different ways:
 
+## GitHub Discussions
+
+You can go to the [Discussions tab](https://github.com/indiana-university/rivet-source/discussions) to ask general questions about Rivet or request new features.
+
 ## Email
 
 You can email us directly at [rivet@iu.edu](mailto:rivet@iu.edu). 
@@ -20,7 +24,3 @@ Members of the Rivet team are active in the Rivet Slack channels:
 
 - [Web Community of Practice](https://iuwebcommunity.slack.com/messages/rivet)
 - [Enterprise Systems](https://iu-uits-es.slack.com/messages/rivet-design-system)
-
-## Collaborative Design Sessions
-
-Members of the Rivet team attend the [User Experience Office's collaborative design sessions](https://ux.iu.edu/about/community/#collab).
