@@ -2,7 +2,6 @@
 
 **Project Management**
 
-* [Roadmap](https://github.com/indiana-university/rivet-source/wiki/Roadmap)
 * [Development process](https://github.com/indiana-university/rivet-source/wiki/Development-process)
 * [Release process](https://github.com/indiana-university/rivet-source/wiki/Release-process)
 * [Issue tracking](https://github.com/indiana-university/rivet-source/wiki/Issue-tracking)
