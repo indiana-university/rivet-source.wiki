@@ -1,36 +1,34 @@
 # Feature requests
 
-We track, discuss, and prioritize Rivet feature requests using GitHub issues.
+We track, discuss, and prioritize Rivet feature requests using GitHub Discussions.
 
-To see the status of open feature requests, check out the [Rivet public backlog](https://github.com/orgs/indiana-university/projects/2). To see all open feature requests sorted by most :thumbsup: reactions, head over to the [Rivet issues page](https://github.com/indiana-university/rivet-source/issues?q=is%3Aissue+is%3Aopen+label%3Arequest+sort%3Areactions-%2B1-desc).
+To see the status of open feature requests, check out the [Rivet public backlog](https://github.com/orgs/indiana-university/projects/2). To see all open feature requests sorted by most :thumbsup: reactions, head over to the [Rivet feature request discussion page](https://github.com/indiana-university/rivet-source/discussions/categories/feature-requests).
 
 ## Before making a feature request
 
-Before you submit a feature request, take a look through the [open issues](https://github.com/indiana-university/rivet-source/issues?q=is%3Aissue+is%3Aopen+label%3Arequest) to see if someone else has already requested a similar feature.
+Before you submit a feature request, take a look through the [list of feature request discussions](https://github.com/indiana-university/rivet-source/discussions/categories/feature-requests) to see if someone else has already requested a similar feature.
 
-If someone else has already requested a new feature similar to yours, make relevant comments and add your :thumbsup: reaction. Use a reaction in place of a "+1" comment. The add reaction button — a plus next to a smiley face — is on the individual issue page itself, near the top right of the box containing the issue text.
+If someone else has already requested a new feature similar to yours, make relevant comments and add your :thumbsup: reaction. Use a reaction in place of a "+1" comment. The add reaction button — a smiley face — is on the individual discussion page itself, near the bottom left of the box containing the first post in the thread.
 
-If you cannot find an existing issue that describes your requested feature, submit an issue using the guidelines below.
+If you cannot find an existing discussion that describes your requested feature, start one using the guidelines below.
 
-Duplicate feature requests will be tagged with the `duplicate` label and closed with a reference to the duplicated issue.
+Duplicate feature requests will be locked with a reference to the relevant discussion thread.
 
 ## Making a feature request through GitHub
 
-If you're new to GitHub issues, here's how you can submit a feature request:
+If you're new to GitHub Discussions, here's how you can submit a feature request:
 
-1. Head over to the [issues page](https://github.com/indiana-university/rivet-source/issues) by clicking the **Issues** tab near the top of the page
-1. Click the **New issue** button near the top of the page to be taken to the [new issue page](https://github.com/indiana-university/rivet-source/issues/new/choose)
-1. Select **Feature request** from the list of options
-
-You can also follow this [direct link to the new feature request form](https://github.com/indiana-university/rivet-source/issues/new?template=feature_request.md).
+1. Head over to the [feature request discussion page](https://github.com/indiana-university/rivet-source/issues) by clicking the **Discussions** tab near the top of the page
+1. Click the **New discussion** button near the top of the page to be taken to the [new discussion page](https://github.com/indiana-university/rivet-source/discussions/new)
+1. Select 💡 **Feature request** from the list of categories
 
 ## Writing a good feature request
 
-Answer the questions in the feature request template to the best of your ability — the more information we have, the better able we are to nail down and fix problems. Be sure to address our five [evaluation criteria](#how-we-evaluate-feature-requests) listed below.
+Provide as much information as you're able about your requested feature and its use case. Screenshots, Figma mockups, example code, and the like are greatly appreciated.
 
-Feature requests that don't use this template will be closed.
+The more information we have, the better able we are to determine if a feature is a good candidate for a future release. Be sure to address our five [evaluation criteria](#how-we-evaluate-feature-requests) listed below.
 
-Please file a separate issue for each feature you're requesting, rather than requesting several features in a single issue.
+Please create a separate discussion for each feature you're requesting, rather than requesting several features in a single thread.
 
 ## How we evaluate feature requests
 
@@ -44,7 +42,7 @@ We evaluate each feature request (and their implementations) according to five c
 
 ## After submitting your feature request
 
-After you submit your feature request, we'll tag it with the `request` label and prioritize it during our next project planning meeting if we feel it meets the criteria above. If we want to know more about your feature request, we'll tag it with the `discussion` label and ask follow-up questions in the issue comments.
+After you submit your feature request, a member of the Rivet team will respond in the thread with follow-up questions and comments.
 
 For more on how we prioritize new development, see the pages about our [issue tracking process](Issue-tracking) and [development process](Development-process).
 
@@ -52,7 +50,7 @@ For more on how we prioritize new development, see the pages about our [issue tr
 
 Our capacity to develop new features each release cycle is limited, and oftentimes new features with the potential to add value wind up being difficult to prioritize.
 
-However, if you've put together an implementation of a feature request in our backlog, we absolutely welcome pull requests — this can be a great way to get new features into Rivet without having to wait for us to develop it ourselves.
+However, if you've put together an implementation of a feature request in our backlog, we welcome pull requests — this can be a great way to get new features into Rivet without having to wait for us to develop it ourselves.
 
 If you'd like to contribute a new feature to Rivet, check out our [guidelines for opening pull requests](Pull-requests).
 
