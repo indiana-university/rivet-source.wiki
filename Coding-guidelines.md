@@ -43,7 +43,7 @@ Many of these guidelines are borrowed from [Airbnb's coding style guide](https:/
 
 ## JavaScript
 
-TBD
+Use [JavaScript Standard Style](https://standardjs.com/).
 
 ## Comments
 
