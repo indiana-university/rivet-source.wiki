@@ -8,7 +8,7 @@ To see the status of open bug reports, check out the [Rivet public backlog](http
 
 Before you file a bug report, take a look through the [open issues](https://github.com/indiana-university/rivet-source/issues?q=is%3Aissue+is%3Aopen+label%3A%22bug+%3Abug%3A%22) to see if someone else has already filed a report for the bug you're encountering.
 
-If someone else has already filed a bug report, make relevant comments and add your :thumbsup: reaction. Use a reaction in place of a "+1" comment. The add reaction button — a plus next to a smiley face — is on the individual issue page itself, near the top right of the box containing the issue text.
+If someone else has already filed a bug report, make relevant comments and add your :thumbsup: reaction. Use a reaction in place of a "+1" comment. The add reaction button — a smiley face — is on the individual issue page itself, near the top right of the box containing the issue text.
 
 If you cannot find an existing issue that describes your bug, submit an issue using the guidelines below.
 
