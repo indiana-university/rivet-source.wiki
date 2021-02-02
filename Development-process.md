@@ -2,7 +2,7 @@
 
 This page describes our process for prioritizing, assigning, and carrying out development for Rivet each month.
 
-As the Rivet team continues to grow and the university continues to explore how to best organize people building websites and software, this process will evolve. We'll be sure to [communicate with developers using Rivet](Communicating-changes) as this process changes.
+As the university continues to explore how to best organize people building websites and software, this process will evolve. We'll be sure to [communicate with developers using Rivet](Communicating-changes) as this process changes.
 
 ## Monthly development cycle
 
