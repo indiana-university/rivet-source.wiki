@@ -12,30 +12,28 @@ Rivet documentation adheres to the [UITS editorial style guide](https://kb.iu.ed
 - Use "JavaScript", not "Javascript" or "JS"
 - Use "px" and "rem", not "PX" or "REM"
     - Do not include a space between a unit of measure and its value
-        - 🤕: 25 px
-        - 😄: 25px
+        - 🤕 : 25 px
+        - 😄 : 25px
 
 ## Addressing the reader
 
 - Use "you", not "a developer" or "developers"
-    - 🤕: "Width utilities allow a developer to constrain the width of a form field."
-    - 😄: "Width utilities allow you to constrain the width of a form field."
+    - 🤕 : "Width utilities allow a developer to constrain the width of a form field."
+    - 😄 : "Width utilities allow you to constrain the width of a form field."
 
 ## Nomenclature
 
-- "Rivet" is unnecessary when describing a component, add-on, or set of utilities
-    - 🤕: "Use the Rivet width utilities to constrain an element's width."
-    - 😄: "Use the width utilities to constrain an element's width."
+- "Rivet" is unnecessary when describing a component or set of utilities in the context of Rivet documentation
+    - 🤕 : "Use the Rivet width utilities to constrain an element's width."
+    - 😄 : "Use the width utilities to constrain an element's width."
 - "component" should be lowercase
 - Include the word "component" the first time a component's name is mentioned in a paragraph; it can be left off in subsequent mentions
-    - 😄: "Use a box component to visually group related content. You can apply custom styles to a box."
+    - 😄 : "Use a box component to visually group related content. You can apply custom styles to a box."
 - Use the indefinite article "a" to refer to a component
-    - 🤕: "Use the box component to group content."
-    - 😄: "Use a box component to group content."
-- "add-on" should be lowercase with a dash
-- Use the indefinite article "a" to refer to an add-on
+    - 🤕 : "Use the box component to group content."
+    - 😄 : "Use a box component to group content."
 - Use the definite article "the" to refer to a collection of utility classes
-    - 😄: "the flex utilities"
+    - 😄 : "the flex utilities"
 - "variant", not "variation"
 - "application", not "app"
 - "documentation", not "doc" or "docs"
@@ -46,25 +44,25 @@ Rivet documentation adheres to the [UITS editorial style guide](https://kb.iu.ed
 ## Titles and summaries
 
 - Use sentence case for titles and summaries
-    - 🤕: "Using the Calendar Datepicker"
-    - 😄: "Using the calendar datepicker"
+    - 🤕 : "Using the Calendar Datepicker"
+    - 😄 : "Using the calendar datepicker"
 - Component summary text should be imperative statements that start with a verb
-    - 🤕: "These utilities make it easy to show or hide content depending on screen size"
-    - 😄: "Show or hide content depending on screen size"
+    - 🤕 : "These utilities make it easy to show or hide content depending on screen size"
+    - 😄 : "Show or hide content depending on screen size"
 - Do not include periods at the end of titles or summaries
 - Do not include the word "variant" in subheadings:
-    - 🤕: "Compact box variant"
-    - 😄: "Compact box"
+    - 🤕 : "Compact box variant"
+    - 😄 : "Compact box"
 
 ## Code
 
 Wrap the following items in `code` tags:
 
-- Rivet version numbers, such as `1.5.0`
+- Rivet version numbers, such as `1.7.0`
 - HTML elements
     - Do not include `<>` around an element name by itself in running text
-        - 🤕: `<div>`
-        - 😄: `div`
+        - 🤕 : `<div>`
+        - 😄 : `div`
     - Include `<>` around an HTML element in running text with attributes, such as `<div class="rvt-p-all-xxl">`
 - CSS class names or parts of class names
     - Include the leading `.` for full CSS class names, such as `.rvt-sr-only`
