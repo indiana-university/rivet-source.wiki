@@ -2,6 +2,8 @@
 
 We welcome pull requests from the community that [fix reported bugs](Bug-reports) or [implement requested features](Feature-requests).
 
+> We are not currently accepting outside contributions to the `2.0.0-dev` branch. This branch is for use by the Rivet team only. Please continue to branch from `develop` as described below.
+
 ## Opening a pull request
 
 Please follow the process outlined below when opening a pull request. 
