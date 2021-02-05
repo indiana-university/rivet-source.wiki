@@ -44,6 +44,7 @@ Many of these guidelines are borrowed from [Airbnb's coding style guide](https:/
 ## JavaScript
 
 - Use [JavaScript Standard Style](https://standardjs.com/)
+- Use [JSDoc](https://jsdoc.app/) to annotate your code
 - Use `data` attributes instead of CSS classes to target your component's DOM elements with JavaScript. CSS classes should not be used to determine a component's behavior or manage its state.
 
 ## Comments
