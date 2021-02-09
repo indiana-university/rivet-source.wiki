@@ -30,7 +30,7 @@ This document is divided into two styles of documentation:
 
 ### Finishing an alpha release
 
-1. When you are ready, submit a pull request with a review request for [Levi](https://github.com/levimcg), [Rachel](https://github.com/illusivesunrae), or [Zach](https://github.com/zttodd).
+1. When you are ready, submit a pull request with a review request for [Levi](https://github.com/levimcg) or [Scott](https://github.com/scottanthonymurray).
 1. If changes are requested, make them.
 1. `finish` your release.
 
