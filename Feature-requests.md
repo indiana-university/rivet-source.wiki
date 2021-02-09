@@ -2,11 +2,11 @@
 
 We track, discuss, and prioritize Rivet feature requests using GitHub Discussions.
 
-To see the status of open feature requests, check out the [Rivet public backlog](https://github.com/orgs/indiana-university/projects/2). To see all open feature requests sorted by most :thumbsup: reactions, head over to the [Rivet feature request discussion page](https://github.com/indiana-university/rivet-source/discussions/categories/feature-requests).
+To see the status of open feature requests, check out the [Rivet public backlog](https://github.com/orgs/indiana-university/projects/2). To see all open feature requests sorted by most :thumbsup: reactions, head over to the [Rivet feature request discussion page](https://github.com/indiana-university/rivet-source/discussions/categories/feature-and-enhancement-requests).
 
 ## Before making a feature request
 
-Before you submit a feature request, take a look through the [list of open feature request discussions](https://github.com/indiana-university/rivet-source/discussions/categories/feature-requests) to see if someone else has already requested a similar feature.
+Before you submit a feature request, take a look through the [list of open feature request discussions](https://github.com/indiana-university/rivet-source/discussions/categories/feature-and-enhancement-requests) to see if someone else has already requested a similar feature.
 
 If someone else has already requested a new feature similar to yours, make relevant comments and add your :thumbsup: reaction. Use a reaction in place of a "+1" comment. The add reaction button — a smiley face — is on the individual discussion page itself, near the bottom left of the box containing the first post in the thread.
 
@@ -18,7 +18,7 @@ Duplicate feature requests will be locked with a reference to the relevant discu
 
 If you're new to GitHub Discussions, here's how you can submit a feature request:
 
-1. Head over to the [feature request discussion page](https://github.com/indiana-university/rivet-source/discussions/categories/feature-requests) by clicking the **Discussions** tab near the top of the page
+1. Head over to the [feature request discussion page](https://github.com/indiana-university/rivet-source/discussions/categories/feature-and-enhancement-requests) by clicking the **Discussions** tab near the top of the page
 1. Click the **New discussion** button near the top of the page to be taken to the [new discussion page](https://github.com/indiana-university/rivet-source/discussions/new)
 1. Select 💡 **Feature request** from the list of categories
 
