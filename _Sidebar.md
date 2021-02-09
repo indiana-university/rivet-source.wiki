@@ -10,7 +10,7 @@
 **Contributing**
 
 * [Bug reports](https://github.com/indiana-university/rivet-source/wiki/Bug-reports)
-* [Feature requests](https://github.com/indiana-university/rivet-source/wiki/Feature-requests)
+* [Feature and enhancement requests](https://github.com/indiana-university/rivet-source/wiki/Feature-requests)
 * [Questions and comments](https://github.com/indiana-university/rivet-source/wiki/Questions-and-comments)
 * [Pull requests](https://github.com/indiana-university/rivet-source/wiki/Pull-requests)
 * [Commit and pull request messages](https://github.com/indiana-university/rivet-source/wiki/Commit-and-pull-request-messages)
