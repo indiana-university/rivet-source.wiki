@@ -26,7 +26,7 @@ Upon publishing your release (and upon each `push` thereafter), CircleCI will bu
 
 ### Finishing a release
 
-1. When you are ready, submit a pull request with a review request for [Levi](https://github.com/levimcg), [Rachel](https://github.com/illusivesunrae), or [Zach](https://github.com/zttodd).
+1. When you are ready, submit a pull request with a review request for [Levi](https://github.com/levimcg) or [Scott](https://github.com/scottanthonymurray).
 1. If changes are requested, make them.
 1. Once the PR is approved, update the `package.json` version to the appropriate release number. **You must include [skip ci] at the end of your commit message.**
 1. Finally, `finish` your release.
