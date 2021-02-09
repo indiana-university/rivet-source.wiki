@@ -19,7 +19,7 @@ Our development cycle is built around [monthly releases](Release-process).
 
 On the last Tuesday of each month, the Rivet team will meet to review new [bug reports](Bug-reports) and [feature requests](Feature-requests) opened during the previous month. 
 
-After new bug reports and feature requests have been labeled, we'll [reach out to the Rivet community](Communicating-changes) with a link to [all feature requests needing votes ranked by most :thumbsup: reactions](https://github.com/indiana-university/rivet-source/discussions/categories/feature-requests) in Github. In these monthly communications, we’ll ask folks to review the ranked feature list and upvote which requests they want prioritized.
+After new bug reports and feature requests have been labeled, we'll [reach out to the Rivet community](Communicating-changes) with a link to [all feature requests needing votes ranked by most :thumbsup: reactions](https://github.com/indiana-university/rivet-source/discussions/categories/feature-and-enhancement-requests) in Github. In these monthly communications, we’ll ask folks to review the ranked feature list and upvote which requests they want prioritized.
 
 Open issues with the `bug` label will be given highest priority and always go to the top of the `To-do` and `In progress` columns.
 
