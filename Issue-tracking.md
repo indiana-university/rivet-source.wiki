@@ -1,10 +1,11 @@
 # Issue tracking
 
-We track, discuss, and prioritize all bug reports and feature requests using GitHub issues.
+We track, discuss, and prioritize all bug reports using GitHub issues.
 
 - View the [public Rivet backlog](https://github.com/orgs/indiana-university/projects/2)
 - See all [open bug reports](https://github.com/indiana-university/rivet-source/issues?q=is%3Aissue+is%3Aopen+label%3A%22bug+%3Abug%3A%22)
-- See all [feature requests sorted by most most :thumbsup: reactions](https://github.com/indiana-university/rivet-source/discussions/categories/feature-requests)
+
+> **Issues should be opened for bug reports only.** Feature and enhancement requests should be posted to [GitHub Discussions](https://github.com/indiana-university/rivet-source/discussions/categories/feature-and-enhancement-requests).
 
 ## Issue labels
 
@@ -19,7 +20,7 @@ We give all issues one or more of the following labels:
 |`maintenance`|A needed update or maintenance task for our internal development tools|
 |`needs more info`|A reported bug we need more information about to verify|
 
-We'll also label issues with a future Rivet version number when they're scheduled to be fixed (in the case of bugs) or added (in the case of feature requests) as part of a release.
+We'll also label issues with a future Rivet version number when they're scheduled to be fixed.
 
 ## Closing issues
 
@@ -33,4 +34,4 @@ In addition to closing fixed bugs, we'll close and label issues for the followin
 |`not reproducible`|We can't reproduce the bug|
 |`out of scope`|The requested new feature falls outside the purpose of Rivet, isn't appropriate for Rivet core, or isn't implementable in the near future|
 
-Issues opened for feature requests and general questions will be moved to the [Discussions tab](https://github.com/indiana-university/rivet-source/discussions).
+Issues opened for feature requests and general questions will be moved to [Discussions](https://github.com/indiana-university/rivet-source/discussions).
