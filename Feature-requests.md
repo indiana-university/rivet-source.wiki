@@ -1,4 +1,4 @@
-# Feature requests
+# Feature and enhancement requests
 
 We track, discuss, and prioritize Rivet feature requests using GitHub Discussions.
 
