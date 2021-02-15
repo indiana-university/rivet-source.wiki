@@ -22,7 +22,7 @@ If you're new to GitHub Discussions, here's how you can submit a feature request
 
 1. Head over to the [feature and enhancement request discussion page](https://github.com/indiana-university/rivet-source/discussions/categories/feature-and-enhancement-requests) by clicking the **Discussions** tab near the top of the page
 1. Click the **New discussion** button near the top of the page to be taken to the [new discussion page](https://github.com/indiana-university/rivet-source/discussions/new)
-1. Select 💡 **Feature request** from the list of categories
+1. Select 💡 **Feature and enhancement requests** from the list of categories
 
 ## Writing a good feature request
 
