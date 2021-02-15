@@ -2,7 +2,7 @@
 
 We track, discuss, and prioritize Rivet feature requests using GitHub Discussions.
 
-To see the status of open feature requests, check out the [Rivet public backlog](https://github.com/orgs/indiana-university/projects/2). To see all open feature requests sorted by most :thumbsup: reactions, head over to the [Rivet feature and enhancement request discussion page](https://github.com/indiana-university/rivet-source/discussions/categories/feature-and-enhancement-requests).
+To see the status of open feature requests, check out the [Rivet public backlog](https://github.com/orgs/indiana-university/projects/2). To see all open feature requests, head over to the [Rivet feature and enhancement request discussion page](https://github.com/indiana-university/rivet-source/discussions/categories/feature-and-enhancement-requests).
 
 > Please do not open issues for feature or enhancement requests — **issues are reserved for bug reports only**.
 
