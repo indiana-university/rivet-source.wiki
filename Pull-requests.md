@@ -4,14 +4,61 @@ We welcome pull requests from the community that [fix reported bugs](Bug-reports
 
 > We are not currently accepting outside contributions to the `2.0.0-dev` branch. This branch is for use by the Rivet team only. Please continue to branch from `develop` as described below.
 
+## Setting up your development environment
+
+The following section describes how to set up a local development environment for working on Rivet.
+
+### Install Node and npm
+
+Before you can start working with Rivet, you'll need to make sure you have Node and npm installed.
+
+To check if you have both installed, run the following command in your terminal:
+
+```sh
+node -v && npm -v
+```
+
+If both are installed, you should see version numbers for each. If you don't have Node or npm installed, go to the [Node website for installation instructions](https://nodejs.org/en/download/).
+
+### Clone the repo
+
+Once you've installed Node and npm, clone this repo into a folder on your computer.
+
+```sh
+git clone https://github.com/indiana-university/rivet-source.git
+cd rivet-source
+```
+
+Next, install Rivet's dependencies via npm:
+
+```sh
+npm install
+```
+
+### Start the development server
+
+After you've installed Rivet's dependencies, run the following command: 
+
+```sh
+npm run start
+```
+
+When you see the following message appear, you can open `http://localhost:3000` in your browser to see the Rivet welcome page:
+
+```sh
+✔ Fractal server is now running at http://localhost:3000
+```
+
+Rivet uses [Fractal](https://fractal.build/guide/components/#components) for local component development. 
+
+The `start` task you ran above watches all component templates (`.njk`), Sass files (`.scss`), and JavaScript files (`.js`) in the `src` directory for changes. If a change is detected, Fractal will automatically update in your browser.
+
 ## Opening a pull request
 
 Please follow the process outlined below when opening a pull request. 
 
 These instructions assume you're familiar with using Git and GitHub. You can [learn more about pull requests](https://help.github.com/articles/about-pull-requests/) on the GitHub website.
 
-1. Fork the `rivet-source` repository, then clone your fork locally. Follow these [instructions on syncing your local fork with the Rivet repository](https://help.github.com/articles/fork-a-repo/#keep-your-fork-synced). 
-1. Set your new `upstream` remote to `https://github.com/indiana-university/rivet-source.git`.
 1. Create a new feature branch off `develop` (the default branch) with the prefix `feature/` (such as `feature/your-feature-name`).
 1. Write your code! Be sure to check out our [coding style guide](Coding-guidelines), [commit message guidelines](Commit-and-pull-request-messages), and [criteria for evaulating new features](Feature-requests#how-we-evaluate-feature-requests).
 1. Commit your changes. Be sure to keep your commits narrow in scope and avoid committing changes not related to your fix or feature.
