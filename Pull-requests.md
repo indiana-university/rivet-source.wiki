@@ -53,6 +53,14 @@ Rivet uses [Fractal](https://fractal.build/guide/components/#components) for loc
 
 The `start` task you ran above watches all component templates (`.njk`), Sass files (`.scss`), and JavaScript files (`.js`) in the `src` directory for changes. If a change is detected, Fractal will automatically update in your browser.
 
+## Automated testing
+
+Rivet uses [Cypress](https://www.cypress.io/) to run automated end-to-end tests on JavaScript components. To run tests after making changes to Rivet JavaScript, do the following:
+
+1. Start the local development server by typing `npm run start` in your terminal if you haven't already.
+1. Open a new terminal window and type `npm run test` to run the Cypress tests.
+1. Check the output in your terminal to make sure all the tests ran successfully.
+
 ## Opening a pull request
 
 Please follow the process outlined below when opening a pull request. 
