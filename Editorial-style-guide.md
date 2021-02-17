@@ -32,6 +32,7 @@ Rivet documentation adheres to the [UITS editorial style guide](https://kb.iu.ed
 - Use the indefinite article "a" to refer to a component
     - 🤕 : "Use the box component to group content."
     - 😄 : "Use a box component to group content."
+    - _Exception: Use the definite article "the" when referring to bug fixes or enhancements made to "the X component"_
 - Use the definite article "the" to refer to a collection of utility classes
     - 😄 : "the flex utilities"
 - "variant", not "variation"
