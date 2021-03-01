@@ -38,6 +38,8 @@ Once your pull request is approved, merge `release/1.x.x` into `master`.
 
 Doing so will trigger the [automated release workflow](https://github.com/indiana-university/rivet-source/blob/develop/.github/workflows/release-v1.yml). This workflow pushes the updated package to `rivet-uits@latest` on npm. It also creates a draft release with its tag, title, and body pre-populated.
 
+> Don't forget to backmerge `master` into `develop` to sync up the branches once you're finished with the release.
+
 ## 7. Confirm publishing of the `rivet-uits` npm package
 
 Go to the [`rivet-uits` page on npm](https://www.npmjs.com/package/rivet-uits) and confirm that the package was updated to the latest version.
@@ -100,3 +102,9 @@ Add information about the newly release version of Rivet to [`data/changelog.jso
   }
 }
 ```
+
+## 12. Merge `release/1.x.x` into `master`
+
+Merge the `release/1.x.x` branch on `rivet-docs` into `master`. This will republish the [rivet.iu.edu](https://rivet.iu.edu) website.
+
+> Don't forget to backmerge `master` into `develop` to sync up the branches once you're finished with the release.
