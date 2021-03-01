@@ -30,7 +30,7 @@ In the `release/1.x.x` branch, update the version number in `package.json` to ma
 
 Open a pull request from `release/1.x.x` against `master` and request the review of the other Rivet team members. 
 
-> **Do not label this pull request with the version number.**
+> **Do not label this particular pull request with the version number.**
 
 ## 6. Merge `release/1.x.x` into `master`
 
@@ -38,7 +38,11 @@ Once your pull request is approved, merge `release/1.x.x` into `master`.
 
 Doing so will trigger the [automated release workflow](https://github.com/indiana-university/rivet-source/blob/develop/.github/workflows/release-v1.yml). This workflow pushes the updated package to `rivet-uits@latest` on npm. It also creates a draft release with its tag, title, and body pre-populated.
 
-## 7. Review and publish the draft release
+## 7. Confirm publishing of the `rivet-uits` npm package
+
+Go to the [`rivet-uits` page on npm](https://www.npmjs.com/package/rivet-uits) and confirm that the package was updated to the latest version.
+
+## 8. Review and publish the draft release
 
 The automated release workflow from the previous step creates a [draft release](https://github.com/indiana-university/rivet-source/releases).
 
