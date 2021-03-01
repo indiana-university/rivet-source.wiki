@@ -54,3 +54,49 @@ Confirm the following:
 * A `rivet.zip` file is attached to the release
 
 If everything looks correct, publish the release.
+
+## 9. Update the Rivet package used by the documentation site
+
+Open the [`rivet-docs` repo](https://github.com/indiana-university/rivet-docs) locally and create a new branch `release/1.x.x` off `develop`.
+
+Run the following command to update the site to use the newly released version of Rivet, replacing `1.x.x` with the new version number:
+
+```sh
+npm i rivet-uits@1.x.x -D
+```
+
+## 10. Update the version numbers appearing on the site
+
+Update the Rivet version numbers in the following places:
+
+* [`.config.yml`](https://github.com/indiana-university/rivet-docs/blob/develop/config.yml)
+* [`content/components/getting-started/npm.md`](https://github.com/indiana-university/rivet-docs/blob/develop/content/components/getting-started/npm.md)
+* [`content/components/_index.md`](https://github.com/indiana-university/rivet-docs/blob/develop/content/components/_index.md)
+
+## 11. Add release notes to the changelog JSON
+
+Add information about the newly release version of Rivet to [`data/changelog.json`](https://github.com/indiana-university/rivet-docs/blob/develop/data/changelog.json). Use the following format:
+
+```json
+{
+  "tag_name": "v1.x.x",
+  "published_at": "YYYY-MM-DDT00:00:00Z",
+  "body": "Rivet 1.x.x is now available. This release adds some new features and fixes some bugs.<!-- end-overview -->",
+  "pulls": {
+    "items": [
+      {
+        "title": "Pull request title",
+        "html_url": "https://github.com/indiana-university/rivet-source/pull/123"
+      },
+      {
+        "title": "Another pull request title",
+        "html_url": "https://github.com/indiana-university/rivet-source/pull/456"
+      },
+      {
+        "title": "Still another pull request title",
+        "html_url": "https://github.com/indiana-university/rivet-source/pull/789"
+      }
+    ]
+  }
+}
+```
