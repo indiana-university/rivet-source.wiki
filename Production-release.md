@@ -20,7 +20,7 @@ The automated release workflow uses these labels to identify which pull requests
 
 ## 3. Create a release branch off `develop`
 
-Create a branch off `develop` for the new release. The branch should use the `feature/1.x.x` naming convention, such as `feature/1.8.1`.
+Create a branch off `develop` for the new release. The branch should use the `release/1.x.x` naming convention, such as `release/1.8.1`.
 
 ## 4. Update the version number in `package.json`
 
