@@ -108,3 +108,7 @@ Add information about the newly release version of Rivet to [`data/changelog.jso
 Merge the `release/1.x.x` branch on `rivet-docs` into `master`. This will republish the [rivet.iu.edu](https://rivet.iu.edu) website.
 
 > Don't forget to backmerge `master` into `develop` to sync up the branches once you're finished with the release.
+
+## 13. Publish CSS and JS to `assets.iu.edu`
+
+Publish the CSS and JS files to the Rivet folders on `assets.iu.edu`. (This must be done manually via SFTP.)
