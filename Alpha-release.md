@@ -88,3 +88,5 @@ Confirm the Rivet version number has been updated in `package.json`.
 ## 12. Merge `release/2.0.0-alpha.x` branch of v2.rivet.iu.edu site into `master`
 
 This will publish the updated v2 documentation site to Sitehost.
+
+> Don't forget to backmerge `master` into `develop` to sync up the branches once you're finished with the release.
