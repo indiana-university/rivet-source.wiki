@@ -26,7 +26,7 @@ Create a branch off `develop` for the new release. The branch should use the `re
 
 In the `release/1.x.x` branch, update the version number in `package.json` to match the version number of the new release.
 
-> Make sure you are updating the version number in `package.json`, and **not** `package-lock.json`!
+> **Make sure you are updating the version number in `package.json`, and not `package-lock.json`!**
 
 ## 5. Open a pull request against `master` and request review
 
