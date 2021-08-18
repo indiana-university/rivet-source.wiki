@@ -40,9 +40,11 @@ Once your pull request is approved, merge `release/2.0.0-alpha.x` into `2.0.0-ma
 
 ## 7. Create and push a new release tag
 
-Create and push a release tag for the new Rivet version. The tag name must follow the format `v2.0.0-alpha.x`.
+Create and push a release tag for the new Rivet version. The tag name must follow the format `v2.0.0-alpha.x` with `x` being the alpha release number.
 
 ```
+git tag -a v2.0.0-alpha.x -m "Release v2.0.0-alpha.x"
+git push --tags
 ```
 
 Doing so will trigger the [automated release workflow](https://github.com/indiana-university/rivet-source/blob/2.0.0-master/.github/workflows/alpha.yml). This workflow pushes the updated package to `rivet-core@latest` on npm. It also creates a draft release with its tag, title, and body pre-populated.
@@ -63,4 +65,4 @@ Confirm the following:
 * **This is a pre-release** option is checked
 * A `rivet.zip` file is attached to the release
 
-If everything looks correct, publish the release.
+If everything looks correct, publish the release. This will update the changelog on [v2.rivet.iu.edu](https://v2.rivet.iu.edu).
