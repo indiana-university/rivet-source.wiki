@@ -59,7 +59,7 @@ The automated release workflow from the previous step creates a [draft release](
 
 Confirm the following:
 
-* The title follows the pattern "Release v2.0.0-alpha.x", such as "Release 2.0.0-alpha.8"
+* The title follows the pattern "Release v2.0.0-alpha.x", such as "Release v2.0.0-alpha.8"
 * The release tag follows the pattern `v2.0.0-alpha.x`, such as `v2.0.0-alpha.8`
 * The release body text contains a list of pull requests related to the new release
 * **This is a pre-release** option is checked
