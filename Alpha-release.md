@@ -65,4 +65,12 @@ Confirm the following:
 * **This is a pre-release** option is checked
 * A `rivet.zip` file is attached to the release
 
-If everything looks correct, publish the release. This will update the changelog on [v2.rivet.iu.edu](https://v2.rivet.iu.edu).
+If everything looks correct, publish the release. This will update the changelog on [v2.rivet.iu.edu](https://v2.rivet.iu.edu) when the site is rebuilt in the next steps.
+
+## 10. Create a release branch on the v2.rivet.iu.edu site
+
+Open the `rivet-v2-rfc-site` repo locally. Create a `release/2.0.0-alpha.x` branch off of `develop` where `x` is the alpha release number.
+
+Run `npm run start` to rebuild the site and open it in your browser at `localhost:8080`.
+
+Go to `http://localhost:8080/docs/getting-started/changelog/` to confirm the changelog has been updated.
