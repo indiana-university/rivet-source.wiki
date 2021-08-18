@@ -69,8 +69,18 @@ If everything looks correct, publish the release. This will update the changelog
 
 ## 10. Create a release branch on the v2.rivet.iu.edu site
 
-Open the `rivet-v2-rfc-site` repo locally. Create a `release/2.0.0-alpha.x` branch off of `develop` where `x` is the alpha release number.
+Open the `rivet-v2-rfc-site` repo locally. Create a `release/2.0.0-alpha.x` branch off `develop` where `x` is the alpha release number.
 
 Run `npm run start` to rebuild the site and open it in your browser at `localhost:8080`.
 
 Go to `http://localhost:8080/docs/getting-started/changelog/` to confirm the changelog has been updated.
+
+## 11. Update the Rivet package used by the v2.rivet.iu.edu site
+
+Run the following command, replacing `x` with the alpha release number:
+
+```
+npm i rivet-core@2.0.0-alpha.x -D
+```
+
+Confirm the Rivet version number has been updated in `package.json`.
