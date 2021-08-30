@@ -111,4 +111,4 @@ Merge the `release/1.x.x` branch on `rivet-docs` into `develop`. This will repub
 
 ## 13. Upload files to `assets.uits.iu.edu`
 
-Download a copy of the latest `.zip` file from the repo and upload the contents to the appropriate folder via SFTP to `assets.uits.iu.edu`.
+Download a copy of the latest `.zip` file from the repo and upload the contents to the appropriate folder via SFTP to `assets.uits.iu.edu`. See Scott for SFTP credentials if you need them.
