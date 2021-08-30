@@ -108,3 +108,7 @@ Add information about the newly release version of Rivet to [`data/changelog.jso
 ## 12. Merge `release/1.x.x` into `develop`
 
 Merge the `release/1.x.x` branch on `rivet-docs` into `develop`. This will republish the [rivet.iu.edu](https://rivet.iu.edu) website to Sitehost-test. If everything looks okay, merge `develop` into `master` to publish the site live to Sitehost.
+
+## 13. Upload files to `assets.uits.iu.edu`
+
+Download a copy of the latest `.zip` file from the repo and upload the contents to the appropriate folder via SFTP to `assets.uits.iu.edu`.
