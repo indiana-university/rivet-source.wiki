@@ -85,6 +85,10 @@ npm i rivet-core@2.0.0-alpha.x -D
 
 Confirm the Rivet version number has been updated in `package.json`.
 
-## 12. Merge the `release/2.0.0-alpha.x` branch of v2.rivet.iu.edu site into `develop`
+## 12. Make any necessary updates to alpha documentation
+
+If any updates are needed to documentation on the back of changes made in the latest alpha, make them now.
+
+## 13. Merge the `release/2.0.0-alpha.x` branch of v2.rivet.iu.edu site into `develop`
 
 This will publish the updated v2 documentation site to [rvtnext.sitehost-test.iu.edu](https://rvtnext.sitehost-test.iu.edu). If everything looks good, merge `develop` into `master`, which will republish the v2 documentation site to Sitehost.
