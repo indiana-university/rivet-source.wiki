@@ -91,4 +91,4 @@ If any updates are needed to documentation on the back of changes made in the la
 
 ## 13. Merge the `release/2.0.0-beta.x` branch of v2.rivet.iu.edu site into `develop`
 
-This will publish the updated v2 documentation site to [rvtnext.sitehost-test.iu.edu](https://rvtnext.sitehost-test.iu.edu). If everything looks good, merge `develop` into `master`, which will republish the v2 documentation site to Sitehost.
+This will publish the updated v2 documentation site to Sitehost-Test. If everything looks good, merge `develop` into `master`, which will republish the v2 documentation site to Sitehost.
