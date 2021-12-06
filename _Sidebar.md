@@ -22,10 +22,3 @@
 
 * [Production release](https://github.com/indiana-university/rivet-source/wiki/Production-release)
 * [Beta release](https://github.com/indiana-university/rivet-source/wiki/Beta-release)
-* [Design tokens](https://github.com/indiana-university/rivet-source/wiki/Design-tokens)
-    * [About Style Dictionary](https://github.com/indiana-university/rivet-source/wiki/Style-Dictionary)
-    * [Create a new token](https://github.com/indiana-university/rivet-source/wiki/Create-a-new-design-token)
-    * [Create a sass map](https://github.com/indiana-university/rivet-source/wiki/Create-a-sass-map-from-a-design-token)
-    * [Create a new filter](https://github.com/indiana-university/rivet-source/wiki/Create-a-new-filter)
-    * [Built-in formats](https://github.com/indiana-university/rivet-source/wiki/Using-Style-Dictionary's-built-in-formats)
-    * [Create a custom format](https://github.com/indiana-university/rivet-source/wiki/Creating-a-custom-format)
