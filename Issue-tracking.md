@@ -1,9 +1,6 @@
 # Issue tracking
 
-We track, discuss, and prioritize all bug reports using GitHub issues.
-
-- View the [public Rivet backlog](https://github.com/orgs/indiana-university/projects/2)
-- See all [open bug reports](https://github.com/indiana-university/rivet-source/issues?q=is%3Aissue+is%3Aopen+label%3A%22bug+%3Abug%3A%22)
+We track, discuss, and prioritize all bug reports using GitHub issues. See all [open bug reports](https://github.com/indiana-university/rivet-source/issues?q=is%3Aissue+is%3Aopen+label%3A%22bug+%3Abug%3A%22).
 
 > **Issues should be opened for bug reports only.** Feature and enhancement requests should be posted to [GitHub Discussions](https://github.com/indiana-university/rivet-source/discussions/categories/feature-and-enhancement-requests).
 
