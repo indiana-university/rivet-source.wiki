@@ -21,7 +21,7 @@
 **Internal Processes**
 
 * [Production release](https://github.com/indiana-university/rivet-source/wiki/Production-release)
-* [Alpha release](https://github.com/indiana-university/rivet-source/wiki/Alpha-release)
+* [Beta release](https://github.com/indiana-university/rivet-source/wiki/Beta-release)
 * [Design tokens](https://github.com/indiana-university/rivet-source/wiki/Design-tokens)
     * [About Style Dictionary](https://github.com/indiana-university/rivet-source/wiki/Style-Dictionary)
     * [Create a new token](https://github.com/indiana-university/rivet-source/wiki/Create-a-new-design-token)
