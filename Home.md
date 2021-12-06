@@ -1,4 +1,4 @@
-# Rivet software design system
+# Rivet design system
 
 This wiki outlines the Rivet team's project management process, describing how we do things like [maintain the backlog](Issue-tracking), [prioritize issues](Development-process), [solicit community feedback](Feedback-channels), and [release updates](Release-process).
 
