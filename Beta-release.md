@@ -44,7 +44,7 @@ Create and push a release tag for the new Rivet version. The tag name must follo
 
 ```
 git tag -a v2.0.0-beta.x -m "Release v2.0.0-beta.x"
-git push --tags
+git push origin v2.0.0-beta.x
 ```
 
 Doing so will trigger the [automated release workflow](https://github.com/indiana-university/rivet-source/blob/2.0.0-master/.github/workflows/beta.yml). This workflow pushes the updated package to `rivet-core@beta` on npm. It also creates a draft release with its tag, title, and body pre-populated.
