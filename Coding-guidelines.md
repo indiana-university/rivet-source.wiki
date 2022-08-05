@@ -26,7 +26,7 @@ Many of these guidelines are borrowed from [Airbnb's coding style guide](https:/
 - Put a semicolon `;` after each CSS rule in a declaration, including the last rule
 - Put the closing brace `}` of rule declarations on its own line
 - Put blank lines between rule declarations
-- Use Rivet Sass variables for color and spacing where possible
+- Use [Rivet Sass variables](https://v2.rivet.iu.edu/docs/design-tokens/) for color and spacing where possible (if you are [using Rivet Sass](https://v2.rivet.iu.edu/docs/getting-started/using-rivet-sass/))
 
 ```css
 .css-rule {
