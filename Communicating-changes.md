@@ -8,7 +8,10 @@ Release notes and requests for feedback are sent to the [Rivet mailing list](mai
 
 ## Slack
 
-Release notes and requests for feedback are posted to the [Rivet Slack channel](https://iuwebcommunity.slack.com/messages/rivet).
+Release notes and requests for feedback are posted to the Rivet Slack channels:
+
+- [Enterprise Systems Slack](https://iu-uits.slack.com/archives/CNLHLKTUL)
+- [Web Community of Practice Slack](https://iuwebcommunity.slack.com/archives/CA85K3H6Y)
 
 ## Changelog
 
