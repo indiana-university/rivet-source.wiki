@@ -19,5 +19,4 @@
 
 **Internal Processes**
 
-* [Production release](https://github.com/indiana-university/rivet-source/wiki/Production-release)
 * [Beta release](https://github.com/indiana-university/rivet-source/wiki/Beta-release)
