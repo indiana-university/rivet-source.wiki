@@ -7,7 +7,7 @@ When writing commit and pull request messages, please stick to the guidelines on
 Each commit or pull request message should start with a verb, such as "changed," "fixed," or "updated."
 
 ✅ : `Fixed JS bug causing contact form to double post` \
-🤕 : `The JS contact form bug is fixed`
+🚫 : `The JS contact form bug is fixed`
 
 ## Use past tense
 
