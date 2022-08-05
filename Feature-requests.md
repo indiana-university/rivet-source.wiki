@@ -60,14 +60,12 @@ We evaluate each feature request (and their implementations) according to five c
 - **Usefulness**. Is the feature potentially useful to the whole Rivet community, or just a specific use case?
 - **Usability**. Does the feature adhere to usability best practices? Are any interactions documented? Is the feature usable at all screen sizes?
 - **Accessibility**. Is the feature accessible to all audiences, regardless of ability? Does the feature [meet WCAG guidelines](https://developers.iu.edu/resources/a11y-evaluation/)?
-- **Visual design**. Is the feature's design consistent with Rivet's visual style and [IU's brand guidelines](https://styleguide.iu.edu/)?
-- **Documentation**. Is the feature [well-documented in plain language](https://ux.iu.edu/writings/writing-effective-documentation/) understandable by developers of all skill levels?
+- **Visual design**. Is the feature's design consistent with Rivet's visual style and [IU's brand guidelines](https://brand.iu.edu/)?
+- **Documentation**. Is the feature well-documented in plain language understandable by developers of all skill levels?
 
 ## After submitting your feature request
 
 After you submit your feature request, a member of the Rivet team will respond in the thread with follow-up questions and comments.
-
-For more on how we prioritize new development, see the pages about our [issue tracking process](Issue-tracking) and [development process](Development-process).
 
 ## Contributing a new feature
 
