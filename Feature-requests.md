@@ -50,7 +50,7 @@ Add a clear and concise description of any alternative solutions or features you
 Add links to any other sites or design systems that implement a feature similar to the one you're requesting.
 
 ## Additional context
-Add any other context or screenshots about the feature request here.
+Add any other context or screenshots about the feature request here. You might also provide a link to a CodePen or GitHub gist with a proposed implementation.
 ```
 
 ## How we evaluate feature requests
