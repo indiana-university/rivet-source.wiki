@@ -22,5 +22,5 @@ You can also send a message to the [Rivet mailing list](mailto:rivet-l@list.iu.e
 
 Members of the Rivet team are active in the Rivet Slack channels: 
 
-- [Web Community of Practice](https://iuwebcommunity.slack.com/messages/rivet)
-- [Enterprise Systems](https://iu-uits-es.slack.com/messages/rivet-design-system)
+- [UITS Slack](https://iu-uits.slack.com/archives/CNLHLKTUL)
+- [Web Community of Practice Slack](https://iuwebcommunity.slack.com/messages/rivet)
