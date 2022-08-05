@@ -66,7 +66,7 @@ Please follow the process outlined below when opening a pull request.
 These instructions assume you're familiar with using Git and GitHub. You can [learn more about pull requests](https://help.github.com/articles/about-pull-requests/) on the GitHub website.
 
 1. Create a new feature branch off `2.0.0-develop` with the prefix `feature/` (such as `feature/your-feature-name`).
-1. Write your code! Be sure to check out our [coding style guide](Coding-guidelines), [commit message guidelines](Commit-and-pull-request-messages), and [criteria for evaulating new features](Feature-requests#how-we-evaluate-feature-requests).
+1. Write your code! Be sure to check out our [coding style guide](Coding-guidelines), [commit message guidelines](Commit-and-pull-request-messages), and [criteria for evaluating new features](Feature-requests#how-we-evaluate-feature-requests).
 1. Commit your changes. Be sure to keep your commits narrow in scope and avoid committing changes not related to your fix or feature.
 1. Locally merge any `upstream` changes into your feature branch using the command `git pull upstream 2.0.0-develop`.
 1. Push your feature branch to your fork using the command `git push origin feature/your-feature-name`.
