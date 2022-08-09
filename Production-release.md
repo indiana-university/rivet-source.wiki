@@ -2,7 +2,7 @@
 
 Rivet uses [GitHub Actions](https://github.com/features/actions) to manage builds and releases.
 
-This article describes how to create a production release for the `2.x.x` beta branch of Rivet.
+This article describes how to create a production release for the `2.x.x` branch of Rivet.
 
 ## 1. Merge all feature branches into `2.0.0-dev`
 
