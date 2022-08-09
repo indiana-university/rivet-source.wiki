@@ -67,7 +67,7 @@ Confirm the following:
 
 If everything looks correct, publish the release. This will update the changelog on [v2.rivet.iu.edu](https://v2.rivet.iu.edu/docs/getting-started/changelog/) when the site is rebuilt in the next steps.
 
-## 10. Create a release branch on the v2.rivet.iu.edu site
+## 10. Create a release branch on the rivet.iu.edu site
 
 Open the `rivet-v2-rfc-site` repo locally. Create a `release/2.x.x` branch off `develop` where `x` is the release number.
 
@@ -77,7 +77,7 @@ Go to `http://localhost:8080/docs/getting-started/changelog/` to confirm the cha
 
 ## 11. Update the Rivet package used by the v2.rivet.iu.edu site
 
-Run the following command, replacing `x` with the beta release number:
+Run the following command, replacing `x` with the release number:
 
 ```
 npm i rivet-core@2.x.x -D
@@ -85,10 +85,10 @@ npm i rivet-core@2.x.x -D
 
 Confirm the Rivet version number has been updated in `package.json`.
 
-## 12. Make any necessary updates to beta documentation
+## 12. Make any necessary updates to documentation
 
-If any updates are needed to documentation on the back of changes made in the latest beta, make them now.
+If any updates are needed to documentation on the back of changes made in the latest release, make them now.
 
-## 13. Merge the `release/2.x.x` branch of v2.rivet.iu.edu site into `develop`
+## 13. Merge the `release/2.x.x` branch of rivet.iu.edu site into `develop`
 
 This will publish the updated v2 documentation site to Sitehost-Test. If everything looks good, merge `develop` into `master`, which will republish the v2 documentation site to Sitehost.
