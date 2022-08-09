@@ -75,7 +75,7 @@ Run `npm run start` to rebuild the site and open it in your browser at `localhos
 
 Go to `http://localhost:8080/docs/getting-started/changelog/` to confirm the changelog has been updated.
 
-## 11. Update the Rivet package used by the v2.rivet.iu.edu site
+## 11. Update the Rivet package used by the rivet.iu.edu site
 
 Run the following command, replacing `x` with the release number:
 
