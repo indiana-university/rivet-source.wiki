@@ -4,6 +4,13 @@ When writing documentation for components and add-ons, please stick to the guide
 
 Rivet documentation adheres to the [UITS editorial style guide](https://kb.iu.edu/d/styl).
 
+## Team name
+
+- "Design Systems", not "Design System"
+- Do not capitalize "team"
+    - ✅ : "The Design Systems team is hosting a pizza party."
+
+
 ## Stylization
 
 - Use "HTML"
