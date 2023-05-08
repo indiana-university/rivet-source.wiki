@@ -1,0 +1,1 @@
+Use data URI background images for icons instead of SVGs in markup for easier updating.
