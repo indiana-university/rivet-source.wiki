@@ -20,4 +20,4 @@
 **Internal Processes**
 
 * [Production release](https://github.com/indiana-university/rivet-source/wiki/Production-release)
-* [Production release](https://github.com/indiana-university/rivet-source/wiki/Icon-usage)
+* [Icon usage](https://github.com/indiana-university/rivet-source/wiki/Icon-usage)
