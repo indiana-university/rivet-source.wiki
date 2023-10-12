@@ -7,4 +7,4 @@ The information on this wiki is intended for people who want to contribute to Ri
 * [Asking general questions](Questions-and-comments)
 * [Opening pull requests](Pull-requests)
 
-For documentation on how to use Rivet, visit [v2.rivet.iu.edu](https://v2.rivet.iu.edu/).
+For documentation on how to use Rivet, visit [rivet.iu.edu](https://rivet.iu.edu/).
