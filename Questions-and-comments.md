@@ -9,6 +9,6 @@ If you have general questions or comments about Rivet, we ask that you post them
 - [Rivet Slack channel (WebCoP)](https://iuwebcommunity.slack.com/archives/CA85K3H6Y)
 - [Rivet mailing list](mailto:rivet-l@list.iu.edu)
 
-If you prefer to ask your question or make your comment privately, you can email the Rivet team directly at [rivet@iu.edu](mailto:rivet@iu.edu).
+If you prefer to ask your question or make your comment privately, you can send a message using the [Rivet support form](https://uitsdesign-fireform.eas.iu.edu/online/form/authen/dshelp).
 
 For more on how to give us feedback about Rivet, [see our page on feedback channels](Feedback-channels).
