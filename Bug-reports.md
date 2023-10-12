@@ -12,7 +12,7 @@ If someone else has already filed a bug report, make relevant comments and add y
 
 If you cannot find an existing issue that describes your bug, submit an issue using the guidelines below.
 
-Duplicate bug reports will be tagged with the `duplicate` label and closed with a reference to the duplicated issue.
+Duplicate bug reports will be closed with a reference to the duplicated issue.
 
 ## Filing a bug report through GitHub
 
