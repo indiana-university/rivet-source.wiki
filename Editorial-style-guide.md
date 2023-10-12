@@ -2,7 +2,7 @@
 
 When writing documentation for components and add-ons, please stick to the guidelines on this page where possible.
 
-Rivet documentation adheres to the [UITS editorial style guide](https://kb.iu.edu/d/styl).
+The Rivet documentation style guide is based on the [UITS editorial style guide](https://kb.iu.edu/d/styl).
 
 ## Team name
 
