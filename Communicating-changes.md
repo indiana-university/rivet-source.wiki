@@ -15,7 +15,7 @@ Release notes and requests for feedback are posted to the Rivet Slack channels:
 
 ## Changelog
 
-Release notes are posted to the [changelog on the Rivet website](https://rivet.iu.edu/docs/getting-started/changelog/). The Rivet changelog pulls from [Rivet releases page on GitHub](https://github.com/indiana-university/rivet-source/releases).
+Release notes are posted to the [changelog on the Rivet website](https://rivet.iu.edu/getting-started/changelog/). The Rivet changelog pulls from [Rivet releases page on GitHub](https://github.com/indiana-university/rivet-source/releases).
 
 ## Blog
 
