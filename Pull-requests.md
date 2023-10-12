@@ -41,23 +41,7 @@ After you've installed Rivet's dependencies, run the following command:
 npm run start
 ```
 
-When you see the following message appear, you can open `http://localhost:3000` in your browser to see the Rivet welcome page:
-
-```sh
-✔ Fractal server is now running at http://localhost:3000
-```
-
-Rivet uses [Fractal](https://fractal.build/guide/components/#components) for local component development. 
-
-The `start` task you ran above watches all component templates (`.njk`), Sass files (`.scss`), and JavaScript files (`.js`) in the `src` directory for changes. If a change is detected, Fractal will automatically update in your browser.
-
-## Automated testing
-
-Rivet uses [Cypress](https://www.cypress.io/) to run automated end-to-end tests on JavaScript components. To run tests after making changes to Rivet JavaScript, do the following:
-
-1. Start the local development server by typing `npm run start` in your terminal if you haven't already.
-1. Open a new terminal window and type `npm run test` to run the Cypress tests.
-1. Check the output in your terminal to make sure all the tests ran successfully.
+After the initial build scripts finish running, the Rivet internal development sandbox will be available at `localhost:8080`.
 
 ## Opening a pull request
 
@@ -66,7 +50,7 @@ Please follow the process outlined below when opening a pull request.
 These instructions assume you're familiar with using Git and GitHub. You can [learn more about pull requests](https://help.github.com/articles/about-pull-requests/) on the GitHub website.
 
 1. Create a new feature branch off `2.0.0-dev` with the prefix `feature/` (such as `feature/your-feature-name`).
-1. Write your code! Be sure to check out our [coding style guide](Coding-guidelines), [commit message guidelines](Commit-and-pull-request-messages), and [criteria for evaluating new features](Feature-requests#how-we-evaluate-feature-requests).
+1. Write your code. Be sure to review [coding style guide](Coding-guidelines), [commit message guidelines](Commit-and-pull-request-messages), and [criteria for evaluating new features](Feature-requests#how-we-evaluate-feature-requests).
 1. Commit your changes. Be sure to keep your commits narrow in scope and avoid committing changes not related to your fix or feature.
 1. Locally merge any `upstream` changes into your feature branch using the command `git pull upstream 2.0.0-dev`.
 1. Push your feature branch to your fork using the command `git push origin feature/your-feature-name`.
@@ -75,4 +59,4 @@ These instructions assume you're familiar with using Git and GitHub. You can [le
 
 ## After opening your pull request
 
-After you open your pull request, a member of the Rivet team will review it. If your pull request is accepted, we'll discuss when your contribution will be merged into `2.0.0-master`.
+After you open your pull request, a member of the Rivet team will review it. If your pull request is accepted, we'll discuss when your contribution will be merged into `2.0.0-develop`.
