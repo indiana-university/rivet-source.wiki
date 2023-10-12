@@ -1,6 +1,5 @@
 [Home](https://github.com/indiana-university/rivet-source/wiki)
 
-* [Issue tracking](https://github.com/indiana-university/rivet-source/wiki/Issue-tracking)
 * [Bug reports](https://github.com/indiana-university/rivet-source/wiki/Bug-reports)
 * [Feature and enhancement requests](https://github.com/indiana-university/rivet-source/wiki/Feature-requests)
 * [Communicating changes](https://github.com/indiana-university/rivet-source/wiki/Communicating-changes)
