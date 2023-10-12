@@ -1,14 +1,9 @@
 [Home](https://github.com/indiana-university/rivet-source/wiki)
 
-**Project Management**
-
 * [Issue tracking](https://github.com/indiana-university/rivet-source/wiki/Issue-tracking)
-* [Communicating changes](https://github.com/indiana-university/rivet-source/wiki/Communicating-changes)
-
-**Contributing**
-
 * [Bug reports](https://github.com/indiana-university/rivet-source/wiki/Bug-reports)
 * [Feature and enhancement requests](https://github.com/indiana-university/rivet-source/wiki/Feature-requests)
+* [Communicating changes](https://github.com/indiana-university/rivet-source/wiki/Communicating-changes)
 * [Questions and comments](https://github.com/indiana-university/rivet-source/wiki/Questions-and-comments)
 * [Pull requests](https://github.com/indiana-university/rivet-source/wiki/Pull-requests)
 * [Commit and pull request messages](https://github.com/indiana-university/rivet-source/wiki/Commit-and-pull-request-messages)
