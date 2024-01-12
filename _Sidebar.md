@@ -15,4 +15,3 @@
 
 * [Production release](https://github.com/indiana-university/rivet-source/wiki/Production-release)
 * [Icon usage](https://github.com/indiana-university/rivet-source/wiki/Icon-usage)
-* [Component JavaScript class file development patterns](https://github.com/indiana-university/rivet-source/wiki/Component-JavaScript-class-file-development-patterns)
